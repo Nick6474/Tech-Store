@@ -1,0 +1,12 @@
+modelo\Cascos.class
+modelo\MouseGamer.class
+com\mycompany\techstoredyn\JakartaRestConfiguration.class
+Servlets\GadgetServlet.class
+modelo\Tablet.class
+com\mycompany\techstoredyn\resources\JakartaEE10Resource.class
+modelo\EditorPermisos.class
+modelo\Inventario.class
+modelo\Gadget.class
+Servlets\LoginServlet.class
+modelo\Usuario.class
+modelo\TecladoGamer.class
